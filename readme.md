@@ -22,7 +22,8 @@ Movie-Recommendation-WebApp is an advanced movie/series recommender system power
 ## 🚀 Run Locally
 
 ```bash
-git clone https://github.com/your-username/cinematch.git
-cd cinematch
-pip install -r requirements.txt
+git clone https://github.com/arju3610/Movie_recommendation.git
+cd Movie-Recommendation-WebApp-main
+pip install -r requirement.txt
 streamlit run app/app.py
+```
