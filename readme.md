@@ -24,7 +24,7 @@ Movie-Recommendation-WebApp is an advanced movie/series recommender system power
 ```bash
 git clone https://github.com/arju3610/Movie_recommendation.git
 cd Movie-Recommendation-WebApp-main
-pip install -r requirement.txt
+pip install -r requirements.txt
 streamlit run app/app.py
 ```
 
@@ -34,11 +34,11 @@ This repository includes a `render.yaml` blueprint for deploying the Streamlit a
 
 1. Push the repository to GitHub.
 2. In Render, choose **New > Blueprint** and select the repository.
-3. Apply the blueprint. It installs `requirement.txt` and starts Streamlit on Render's `$PORT`.
+3. Apply the blueprint. It installs `requirements.txt` and starts Streamlit on Render's `$PORT`.
 
 If creating the service manually, use:
 
 ```text
-Build Command: pip install -r requirement.txt
+Build Command: pip install -r requirements.txt
 Start Command: streamlit run app/app.py --server.address 0.0.0.0 --server.port $PORT
 ```
