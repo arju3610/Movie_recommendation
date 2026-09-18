@@ -1,8 +1,11 @@
 import streamlit as st
 import pandas as pd
+from pathlib import Path
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 import altair as alt
+
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 # Initialize session state
 if "watchlist" not in st.session_state:
@@ -95,9 +98,9 @@ if st.session_state.show_watchlist:
 @st.cache_data
 def load_data():
     # Load each dataset
-    netflix = pd.read_csv("../data/NetflixOriginals.csv").head(30)
-    prime = pd.read_csv("../data/Amazon Prime Movies.csv").head(15)
-    imdb = pd.read_csv("../data/IMDb Top 1000.csv").head(10)
+    netflix = pd.read_csv(DATA_DIR / "NetflixOriginals.csv").head(30)
+    prime = pd.read_csv(DATA_DIR / "Amazon Prime Movies.csv").head(15)
+    imdb = pd.read_csv(DATA_DIR / "IMDb Top 1000.csv").head(10)
 
     # Add platform column
     netflix["platform"] = "Netflix"
